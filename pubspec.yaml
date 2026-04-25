@@ -1,0 +1,39 @@
+name: pickleball_app
+description: Pickleball Court Management and Player Queueing System
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.1.0
+  provider: ^6.0.5
+  shared_preferences: ^2.2.0
+  intl: ^0.18.1
+  flutter_secure_storage: ^9.0.0
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+  pull_to_refresh: ^2.0.0
+  flutter_native_splash: ^2.3.5
+  flutter_svg: ^2.0.7
+  package_info_plus: ^5.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_native_splash:
+  color: "#2E7D32"
+  image: assets/images/splash_logo.png
+  android: true
+  ios: true
